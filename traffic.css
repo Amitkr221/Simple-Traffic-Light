@@ -1,0 +1,34 @@
+body {
+  background: lightcyan;
+  text-align: center;
+  color: rgb(70, 72, 74);
+}
+
+.traffic {
+  height: 300px;
+  background: grey;
+  width: 100px;
+  border-radius: 20px;
+  margin: 0 auto;
+  padding-top: 20px;
+}
+
+.light {
+  height: 70px;
+  width: 70px;
+  border-radius: 50px;
+  margin: 10px auto;
+  padding: 5px;
+}
+
+.red.active {
+  background: red;
+}
+
+.yellow.active {
+  background: yellow;
+}
+
+.green.active {
+  background: green;
+}
